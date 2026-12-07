@@ -9,6 +9,7 @@ export default defineConfig({
   site: 'https://rnagrodzki.github.io',
   base: '/ai-setup-automation',
   output: 'static',
+  compressHTML: true,
   integrations: [
     mdx(),
     sitemap(),
